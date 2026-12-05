@@ -1,3 +1,8 @@
+> **Mirror backup of [Nekomo-App/OG-Kuro-No-Source](https://github.com/Nekomo-App/OG-Kuro-No-Source)** — mirrored copy for archival; development happens on the original repo.
+> **Fork of [deceptions/no](https://github.com/deceptions/no)** — this backup mirrors a fork; development happens on the upstream repo.
+
+---
+
 <div align="center">
 
 # 🏴 Unofficial Kuro No Archive & Nekomo
